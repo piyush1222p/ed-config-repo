@@ -1,0 +1,14 @@
+spring:
+  http:
+    serviceclient:
+      user-service:
+        base-url: http://localhost:8080
+  application:
+    name: post-service
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/post_db
+    username: root
+    password: ''
+server:
+  port: 8082
