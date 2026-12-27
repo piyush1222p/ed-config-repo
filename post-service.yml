@@ -11,6 +11,8 @@ spring:
     username: root
     password: ''
 
+WelcomeMessage: "Hi Welcome to Post World"
+
 management:
   endpoints:
     web:
