@@ -10,5 +10,11 @@ spring:
     url: jdbc:mysql://localhost:3306/post_db
     username: root
     password: ''
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
 server:
   port: 8082
