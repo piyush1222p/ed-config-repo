@@ -2,7 +2,7 @@ spring:
   http:
     serviceclient:
       user-service:
-        base-url: http://localhost:8082
+        base-url: lb://user-service
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/post_db
