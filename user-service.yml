@@ -9,4 +9,4 @@ spring:
 server:
   port: 8082
 
-WelcomeMessage: "RaOne World is gone and GOne World is on"
+WelcomeMessage: "This is test hitting on ping"
