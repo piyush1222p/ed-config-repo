@@ -3,15 +3,13 @@ spring:
     serviceclient:
       user-service:
         base-url: http://localhost:8082
-  application:
-    name: post-service
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/post_db
     username: root
     password: ''
 
-WelcomeMessage: "RaOne World is gone and GOne World is on"
+WelcomeMessage: "RaOne World"
 
 management:
   endpoints:
