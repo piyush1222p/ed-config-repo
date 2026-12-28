@@ -11,7 +11,7 @@ spring:
     username: root
     password: ''
 
-WelcomeMessage: "Hi Welcome to our Blog World"
+WelcomeMessage: "RaOne World is gone and GOne World is on"
 
 management:
   endpoints:
