@@ -2,7 +2,7 @@ spring:
   http:
     serviceclient:
       user-service:
-        base-url: http://localhost:8080
+        base-url: http://localhost:8082
   application:
     name: post-service
   datasource:
